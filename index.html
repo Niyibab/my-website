@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azmob AI Consulting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Poppins',sans-serif; 
+      line-height:1.6; 
+      color:#333; 
+      padding-top:80px;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(10,102,194,0.95);
+      color: white;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 5%;
+    }
+
+    .site-logo {
+      height: 50px;
+      width: auto;
+      transition: all 0.2s ease-in-out;
+    }
+    .site-logo:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    .header-title {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.4rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .header-title a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 0;
+    }
+
+    .btn {
+      background: #ffb703; 
+      color: #111; 
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px; 
+      font-weight: 600; 
+      text-decoration: none; 
+      transition: 0.3s;
+    }
+    .btn:hover {background:#ffa500;}
+
+    /* Hero */
+    .hero {
+      display:flex; 
+      flex-direction:column; 
+      align-items:center; 
+      justify-content:center;
+      text-align:center; 
+      height:100vh; 
+      padding:0 5%;
+      background: linear-gradient(135deg,#0a66c2,#004182); 
+      color:white;
+    }
+    .hero h2 {
+      font-size:2.8rem; 
+      max-width:700px; 
+      margin-bottom:1rem;
+    }
+    .hero p {
+      font-size:1.2rem; 
+      max-width:600px; 
+      margin-bottom:2rem; 
+      color:#f0f0f0;
+    }
+    .hero .btn {
+      font-size:1.2rem; 
+      padding:1rem 2rem;
+    }
+    .trust {
+      margin-top:2rem; 
+      font-size:.95rem; 
+      color:#ddd;
+    }
+
+    section {padding:5rem 10%; text-align:center;}
+    h2.section-title {font-size:2rem; margin-bottom:2rem; color:#0a66c2;}
+
+    #services {background:#f5f7fa;}
+    .services {display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+    .card {
+      background:#ffffffcc;
+      padding:2rem; 
+      border-radius:16px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.06); 
+      text-align:center;
+    }
+    .card h3 {margin-bottom:.5rem; color:#0a66c2;}
+
+    #whyus {background:#eef2f6;}
+    .values {display:flex; flex-wrap:wrap; justify-content:center; gap:2rem; margin-top:2rem;}
+    .value {
+      flex:1 1 250px; 
+      padding:1.5rem; 
+      background:#ffffffcc;
+      border-radius:16px; 
+      border:1px solid #e1e6ec;
+      box-shadow:0 3px 8px rgba(0,0,0,0.05);
+    }
+
+    #book {background:#f5f7fa;}
+    .cta {
+      background:linear-gradient(135deg,#0a66c2,#004182); 
+      color:white;
+      border-radius:16px; 
+      padding:3rem 2rem; 
+      max-width:700px; 
+      margin:0 auto;
+      box-shadow:0 6px 14px rgba(0,0,0,0.15);
+    }
+    .cta h2 {margin-bottom:1rem;}
+    .cta p {margin-bottom:2rem;}
+
+    footer {
+      background:#004182; 
+      color:white; 
+      text-align:center; 
+      padding:1rem; 
+      margin-top:2rem;
+    }
+
+    @media(max-width:768px) {
+      .hero h2 {font-size:2rem;}
+      .hero p {font-size:1rem;}
+      .site-logo {height:40px;}
+      nav {flex-direction: column; gap:0.75rem;}
+      .btn {padding:0.6rem 1.2rem; font-size:1rem;}
+      .header-title {
+        position: static;
+        transform: none;
+        text-align: center;
+        width: 100%;
+        margin-top: 0.5rem;
+      }
+      header {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="C:\Users\User\Desktop\Azmob Logo.png" alt="Azmob AI Logo" class="site-logo">
+    </a>
+    <h1 class="header-title"><a href="index.html">Azmob AI Consulting</a></h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#whyus">Why Us</a>
+      <a href="https://calendly.com/azmobconsulting/30min" class="btn">Book a Call</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Automate, Scale & Grow <br> with AI Solutions</h2>
+    <p>We help businesses streamline operations, boost efficiency, and increase revenue with AI-driven workflows.</p>
+    <a href="https://calendly.com/azmobconsulting/30min" class="btn">🚀 Book a Free Strategy Call</a>
+    <div class="trust">✔ Trusted by consultants, agencies & small businesses</div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Automation Workflows</h3>
+        <p>Streamline your operations with n8n, Make.com, Zapier, and AI agents.</p>
+      </div>
+      <div class="card">
+        <h3>CRM Integrations</h3>
+        <p>Seamless GoHighLevel & HubSpot setups tailored for your business.</p>
+      </div>
+      <div class="card">
+        <h3>AI Marketing Campaigns</h3>
+        <p>AI-powered campaigns to reach more clients and increase ROI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="whyus">
+    <h2 class="section-title">Why Choose Us</h2>
+    <div class="values">
+      <div class="value"><h3>⚡ Efficiency</h3><p>Save hours with automation that works 24/7.</p></div>
+      <div class="value"><h3>📈 Scalability</h3><p>Grow without adding extra overhead.</p></div>
+      <div class="value"><h3>🚀 Growth</h3><p>Turn AI workflows into revenue-driving systems.</p></div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section id="book">
+    <div class="cta">
+      <h2>Ready to Automate & Scale?</h2>
+      <p>Book your free strategy call today and discover how AI can transform your business.</p>
+      <a href="https://calendly.com/azmobconsulting/30min" class="btn">Book a Free Call</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Azmob AI Consulting. All rights reserved.</p>
+  </footer>
+</body>
+</html>
